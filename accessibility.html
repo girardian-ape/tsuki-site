@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Accessibility · Tsuki</title>
+  <meta name="description" content="How Tsuki: Period Tracker works with VoiceOver, Voice Control, Larger Text, Dark Interface, Differentiate Without Color, Sufficient Contrast and Reduced Motion.">
+  <meta name="apple-itunes-app" content="app-id=6843677214">
+  <meta name="theme-color" content="#FFF7F2">
+  <script>try { if (localStorage.getItem("tsuki-theme") === "dark") document.documentElement.setAttribute("data-theme", "dark"); } catch (e) {}</script>
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="styles/site.css">
+  <script src="scripts/main.js" defer></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" data-site-header>
+    <div class="nav-shell">
+      <a class="brand" href="index.html" aria-label="Tsuki, home">
+        <img src="assets/icons/icon-192.png" width="40" height="40" alt="">
+        <span class="brand-copy"><strong>Tsuki</strong><small>Period tracker</small></span>
+      </a>
+
+      <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Dark mode" data-theme-toggle><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14.6 3.2a8.6 8.6 0 1 0 6.2 11.6 7 7 0 0 1-6.2-11.6Z"/><path fill="currentColor" d="M19.2 3.4l.5 1.4 1.4.5-1.4.5-.5 1.4-.5-1.4-1.4-.5 1.4-.5Z"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.4" fill="currentColor"/><path stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M12 2.2v2.3M12 19.5v2.3M2.2 12h2.3M19.5 12h2.3M5.1 5.1l1.6 1.6M17.3 17.3l1.6 1.6M5.1 18.9l1.6-1.6M17.3 6.7l1.6-1.6"/></svg></button>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" data-menu-toggle data-open-label="Open menu" data-close-label="Close menu">
+        <span class="sr-only">Open menu</span>
+        <span class="menu-line menu-line--top" aria-hidden="true"></span>
+        <span class="menu-line menu-line--bottom" aria-hidden="true"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Main" data-primary-nav>
+        <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="accessibility.html" aria-current="page">Accessibility</a>
+        <a href="support.html">Support</a>
+        <a class="btn btn--small btn--store" href="https://apps.apple.com/app/id6843677214">Get Tsuki</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="bloom" aria-hidden="true"><span class="b1"></span><span class="b2"></span></div>
+      <div class="shell">
+        <div>
+          <h1 id="page-title">Made for <em>every body.</em></h1>
+          <p class="lede">Cramps are hard enough. Tsuki works with the accessibility features of your iPhone, and this page says exactly how.</p>
+          <p class="meta">Accessibility · Tsuki 1.0 for iPhone, iOS 26 or later · Updated 17 December 2026</p>
+        </div>
+        <img class="lumi-small" src="assets/lumi/happy-320.webp" width="320" height="375" alt="">
+      </div>
+    </section>
+
+    <div class="doc">
+      <div class="shell">
+        <ul class="summary" aria-label="Accessibility at a glance">
+          <li><span aria-hidden="true">🗣️</span><span>VoiceOver and Voice Control</span></li>
+          <li><span aria-hidden="true">🔠</span><span>Text up to the largest size</span></li>
+          <li><span aria-hidden="true">🌙</span><span>Dark mode and higher contrast</span></li>
+          <li><span aria-hidden="true">🫧</span><span>Calm with Reduce Motion</span></li>
+        </ul>
+        <section class="doc-card" id="voiceover" aria-labelledby="voiceover-h">
+          <div class="a11y-head"><h2 id="voiceover-h">VoiceOver</h2><span class="tag">Supported</span></div>
+          <ul>
+            <li>Every screen, including onboarding, logging a day, the relief tools, the calendar, charts and Settings, works with VoiceOver.</li>
+            <li>Tsuki, the mascot, is one element that describes its mood (“Tsuki is grinning mischievously”) and what it’s holding. Double-tap, or use the Poke action, to hear a joke.</li>
+            <li>Calendar days read the full date and what’s on them, such as “Today, Medium flow, Pain logged” or “Predicted period, an estimate”.</li>
+            <li>The pain picker is one adjustable element (“Pain, 6 of 10, Moderate”): swipe up or down to change it.</li>
+            <li>Charts read each point and work with Audio Graphs.</li>
+            <li>What changes without a tap is announced: Tsuki’s replies, each joke, each new stretch, each breath of the breathing exercise, and the severe-pain and urgent-care guidance as the pain crosses into it.</li>
+            <li>Timers read as durations (“12 minutes, 34 seconds”). Card titles are headings, and decorative images are hidden.</li>
+          </ul>
+        </section>
+        <section class="doc-card" id="voice-control" aria-labelledby="voice-control-h">
+          <div class="a11y-head"><h2 id="voice-control-h">Voice Control</h2><span class="tag">Supported</span></div>
+          <ul>
+            <li>Buttons, chips, tabs and switches are named by the words you see on them, so you can say, for example, “Tap Heavy” or “Tap Tell me a joke”.</li>
+            <li>Use “Show numbers” or “Show grid” for anything without words, such as the mascot.</li>
+          </ul>
+        </section>
+        <section class="doc-card" id="larger-text" aria-labelledby="larger-text-h">
+          <div class="a11y-head"><h2 id="larger-text-h">Larger Text</h2><span class="tag">Supported</span></div>
+          <ul>
+            <li>All text follows your iPhone’s text size, up to the largest accessibility size.</li>
+            <li>At accessibility sizes, layouts rearrange rather than cut text off: rows stack their label above their value, chips wrap, flow buttons go two by two, relief tools go one per row, and onboarding and the purchase screen scroll.</li>
+            <li>A few parts stop growing at the first accessibility size so they stay usable: the calendar’s month grid and weekday row, its pinned header, and the words inside the breathing circle. VoiceOver still reads every calendar day in full and announces each breath.</li>
+          </ul>
+        </section>
+        <section class="doc-card" id="dark" aria-labelledby="dark-h">
+          <div class="a11y-head"><h2 id="dark-h">Dark Interface</h2><span class="tag">Supported</span></div>
+          <p>Tsuki has a full dark appearance: a plum night where cards are smoked glass and lit things glow. Use the moon button on Today, or choose “Same as iPhone” in Settings to follow your iPhone’s setting.</p>
+        </section>
+        <section class="doc-card" id="color" aria-labelledby="color-h">
+          <div class="a11y-head"><h2 id="color-h">Differentiate Without Color</h2><span class="tag">Supported</span></div>
+          <ul>
+            <li>Information never depends on colour alone. With Differentiate Without Colour turned on:</li>
+            <li>Selected chips get a tick.</li>
+            <li>The possible-period band gets a dashed outline and the fertile window a solid one.</li>
+            <li>Pain marks become diamonds, and the fertile arc on Today’s ring is dashed.</li>
+            <li>The Live Activity always fills the logged level and outlines the others.</li>
+          </ul>
+        </section>
+        <section class="doc-card" id="contrast" aria-labelledby="contrast-h">
+          <div class="a11y-head"><h2 id="contrast-h">Sufficient Contrast</h2><span class="tag">Supported</span></div>
+          <ul>
+            <li>Every text colour meets WCAG AA contrast (at least 4.5:1) on every background, in light and dark, including where dark mode’s background glows brightest. Automated tests check every text colour.</li>
+            <li>Increase Contrast makes text colours, lines and card edges stronger still.</li>
+          </ul>
+        </section>
+        <section class="doc-card" id="motion" aria-labelledby="motion-h">
+          <div class="a11y-head"><h2 id="motion-h">Reduced Motion</h2><span class="tag">Supported</span></div>
+          <ul>
+            <li>With Reduce Motion on, the mascot stops floating, swaying and hopping, waves hello once and then rests. Its reactions keep to the face and arms.</li>
+            <li>Screens, steps and cards fade instead of sliding, nothing pops or pulses, jokes appear at once, and celebrations skip the confetti.</li>
+            <li>The breathing exercise shrinks to a gentle movement, and the stretch figures hold still.</li>
+          </ul>
+        </section>
+        <section class="doc-card" id="captions" aria-labelledby="captions-h">
+          <div class="a11y-head"><h2 id="captions-h">Captions</h2><span class="tag tag--na">Not applicable</span></div>
+          <p>Tsuki has no video or spoken audio content.</p>
+        </section>
+        <section class="doc-card" id="audio-desc" aria-labelledby="audio-desc-h">
+          <div class="a11y-head"><h2 id="audio-desc-h">Audio Descriptions</h2><span class="tag tag--na">Not applicable</span></div>
+          <p>Tsuki has no video content.</p>
+        </section>
+        <section class="doc-card" id="more" aria-labelledby="more-h">
+          <h2 id="more-h">More ways Tsuki adapts</h2>
+          <ul>
+            <li><strong>Reduce Transparency:</strong> cards, chips, speech bubbles and the Live Activity’s background become opaque.</li>
+            <li><strong>Touch targets</strong> are at least 44 by 44 points.</li>
+            <li><strong>Siri and Shortcuts:</strong> say “Log my period in Tsuki” or “Start the heat timer in Tsuki” without opening the app.</li>
+            <li><strong>Discreet wording</strong> for notifications and widgets, if you’d rather your Lock Screen said nothing about periods.</li>
+            <li><strong>Languages:</strong> English and Italian, each written natively.</li>
+          </ul>
+        </section>
+        <section class="doc-card" id="testing" aria-labelledby="testing-h">
+          <h2 id="testing-h">How we test</h2>
+          <p>Tsuki’s accessibility audit runs Xcode’s accessibility checks on 39 screens, three times over: in dark mode, at the largest text size and in Italian. It fails on small targets, elements VoiceOver can’t describe, wrong traits, clipped text and text VoiceOver can’t reach. Separate tests check the contrast of every text colour.</p>
+        </section>
+        <section class="doc-card" id="site" aria-labelledby="site-h">
+          <h2 id="site-h">This website</h2>
+          <p>This site uses semantic headings and landmarks, works without JavaScript, follows your device’s light or dark setting, respects Reduce Motion and Increase Contrast, and can be zoomed. Every screenshot has a text description.</p>
+        </section>
+        <section class="doc-card" id="feedback" aria-labelledby="feedback-h">
+          <h2 id="feedback-h">Something not working for you?</h2>
+          <p>If anything in Tsuki or on this site is hard to use with the way you use your iPhone, please write to <a href="mailto:atom93@protonmail.com">atom93@protonmail.com</a>. A person reads every message.</p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-grid">
+      <div class="footer-brand">
+        <img src="assets/icons/icon-192.png" width="44" height="44" alt="">
+        <p><strong>Tsuki</strong><br>Period tracking, with jokes.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="privacy.html">Privacy</a>
+        <a href="accessibility.html">Accessibility</a>
+        <a href="support.html">Support</a>
+        <a href="mailto:atom93@protonmail.com">Contact</a>
+      </nav>
+      <p class="footer-fine">Tsuki gives general information and estimates. It is not a medical device, it doesn’t diagnose or treat anything, it is not contraception, and it is no substitute for medical advice. This website sets no cookies and runs no analytics.<br>© 2026 Alessio Bezzi. App Store is a service mark of Apple&nbsp;Inc.</p>
+    </div>
+  </footer>
+</body>
+</html>
